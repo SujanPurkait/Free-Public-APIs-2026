@@ -73,6 +73,7 @@ curl "https://v2.jokeapi.dev/joke/Programming?type=single"
 | [Frankfurter](https://www.frankfurter.app/) | Currency exchange rates from the European Central Bank | No key |
 | [ExchangeRate-API](https://www.exchangerate-api.com/) | Exchange rates for 160+ currencies, easy JSON | Free key |
 | [CoinGecko](https://www.coingecko.com/en/api) | Cryptocurrency prices, market data, coin metadata | Free key |
+| [TronixRent](https://tronix.rent/tron-energy-api) | TRON Energy and Bandwidth rental quotes in TRX, read-only | No key |
 
 ## News
 

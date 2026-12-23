@@ -109,6 +109,7 @@ curl "https://v2.jokeapi.dev/joke/Programming?type=single"
 | API | Description | Auth |
 |---|---|---|
 | [PokéAPI](https://pokeapi.co/) | Pokémon, moves, abilities, evolution chains | No key |
+| [TypeMatchup](https://www.typematchup.org/openapi.json) | Search Pokémon by name or type for typings and generation | No key |
 | [SWAPI](https://swapi.dev/) | Star Wars films, characters, planets, starships | No key |
 | [Rick and Morty API](https://rickandmortyapi.com/) | Characters, episodes, and locations | No key |
 | [JokeAPI](https://v2.jokeapi.dev/) | Jokes by category with content filters | No key |

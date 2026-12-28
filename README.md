@@ -162,6 +162,7 @@ curl "https://v2.jokeapi.dev/joke/Programming?type=single"
 | [DummyJSON](https://dummyjson.com/) | Dummy products, users, carts, quotes with search | No key |
 | [ReqRes](https://reqres.in/) | Hosted REST API for front-end testing and demos | No key* |
 | [GitHub REST API](https://docs.github.com/en/rest) | Repos, users, issues, search — build GitHub tools | No key* |
+| [Leadsets](https://www.leadsets.ai/docs/mcp) | B2B people & company search, contact enrichment, email verification, and website scraping (1,000 free enrichments + 100 free search records) | Free key |
 
 \* Unauthenticated use is rate-limited; a free token/key raises limits. Check docs.
 
